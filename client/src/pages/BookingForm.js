@@ -422,7 +422,6 @@ const BookingForm = () => {
         return;
       }
 
-      // Show success message only on success
       setIsSubmitted(true);
       
       // Log booking data (in real app, you would send this to your backend)
